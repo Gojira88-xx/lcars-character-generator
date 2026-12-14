@@ -2,8 +2,7 @@ LCARS Multi-System Character Generator & Biographical Dossier — v7.7 Changelog
 
     JSON Export & External App Compatibility (exportCharJSON): Added full character sheet export to .json capturing charState across all supported rulesets (TSR Marvel FASERIP, FASA Star Trek, Star Frontiers, Palladium Robotech, Mongoose Traveller, Star Wars D6, DC Heroes, and DC Universe WEG), plus top-level compatibility fields (species, rank, arch, trait, savedSourceSystem) for external bridge crew and tabletop apps.
     JSON Import & State Restoration (importCharJSON): Fixed file reader execution and added deep-merge state restoration (Object.assign) so loaded .json files preserve newer ruleset sub-objects, restore the active sourceSystem and edition dropdowns, prevent DOM overwrite via renderAll(true), and trigger confirmation diagnostics.
-    Extended Panel & UI Controls: Integrated extended character builder controls and attribution metadata (Created by Gojira1988 // Built with Google AI
-    ) for public hosting and bridge crew creation workflows.​
+    Extended Panel & UI Controls: Integrated extended character builder controls and attribution metadata (Created by Gojira1988 // Built with Google AI) for public hosting and bridge crew creation workflows.​
 
 Quick Start (How to Run)
 
