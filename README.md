@@ -1,13 +1,9 @@
+LCARS Multi-System Character Generator & Biographical Dossier — v7.7 Changelog
 
-LCARS Character Translator — v7.7 Changelog
-
-• JSON Export & Cross-App Serialization (exportCharJSON): Added full character sheet export to .json capturing charState across all supported rulesets (TSR Marvel FASERIP, FASA Star Trek, Star Frontiers, Palladium Robotech, Mongoose Traveller, Star Wars D6, DC Heroes, and DC Universe WEG), plus top-level compatibility fields (species, rank, arch, trait, savedSourceSystem) for direct import into the LCARS Relationship & Social Web Generator and external bridge crew apps.
-• JSON Import & State Restoration (importCharJSON): Fixed file reader execution and added deep-merge state restoration (Object.assign) so loaded .json files preserve newer ruleset sub-objects, restore the active sourceSystem and edition dropdowns, prevent DOM overwrite via renderAll(true), and trigger confirmation diagnostics.
-• Extended Panel & UI Controls: Integrated extended character builder controls and attribution metadata (Built with Google AI) for public hosting and bridge crew creation workflows.
-LCARS Multi-System Character Generator & Biographical Dossier (v7.6)
-
-A standalone, single-file LCARS-styled tabletop RPG character generator covering 8 classic science-fiction and superhero roleplaying systems. Built as a zero-dependency local HTML application—no internet connection, server setup, or installation required.
-Companion Play-Aid Notice: This utility is a non-commercial companion play-aid designed to speed up character creation and NPC generation. It contains no copyrighted rulebook text, game mechanics, or full power/skill descriptions—players and Game Masters will still need the official rulebooks for each system to play.
+    JSON Export & External App Compatibility (exportCharJSON): Added full character sheet export to .json capturing charState across all supported rulesets (TSR Marvel FASERIP, FASA Star Trek, Star Frontiers, Palladium Robotech, Mongoose Traveller, Star Wars D6, DC Heroes, and DC Universe WEG), plus top-level compatibility fields (species, rank, arch, trait, savedSourceSystem) for external bridge crew and tabletop apps.
+    JSON Import & State Restoration (importCharJSON): Fixed file reader execution and added deep-merge state restoration (Object.assign) so loaded .json files preserve newer ruleset sub-objects, restore the active sourceSystem and edition dropdowns, prevent DOM overwrite via renderAll(true), and trigger confirmation diagnostics.
+    Extended Panel & UI Controls: Integrated extended character builder controls and attribution metadata (Created by Gojira1988 // Built with Google AI
+    ) for public hosting and bridge crew creation workflows.​
 
 Quick Start (How to Run)
 
