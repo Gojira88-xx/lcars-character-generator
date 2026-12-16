@@ -51,7 +51,7 @@ Key Features
 
 Reporting Edge Cases & Feedback
 
-Current release v7.7 (Single-System Public Edition)
+Current release v7.8 (Single-System Public Edition)
 Because this generator spans 8 distinct game engines, dozens of sourcebooks, and 6 biological life stages, community playtesting helps catch rare edge cases. If you spot an unusual stat, age, or species interaction, please share:
 1. The Version (v7.6)
 2. The Source Ruleset & Edition selected
